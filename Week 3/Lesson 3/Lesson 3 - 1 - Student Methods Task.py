@@ -29,7 +29,7 @@ HINTS:
 - A birthday can be stored as text, for example "12/05/2005".
 """
 
-
+""""
 class Student:
     def __init__(self, firstname, lastname, birthday):
         self.firstname = firstname # student's first name
@@ -38,7 +38,7 @@ class Student:
         self.birthday = birthday #example "12/05/2005"
         self.scores = [] # [90, 85]
         
-    def add_score(self, ???):
+    #def add_score(self, ???):
         
     def change_name(self, ???,???):
         
@@ -46,16 +46,18 @@ class Student:
         
     def change_birthday(???, ):
     
-    def print_info(??):
+    #def print_info(??):
+
     """ 
-        Output:
-        The students name is NAME LASTNAME, birthday BIRTHDAY.
-        (if gender is male) His scores are SCORES
-        (if gender is female) Her scores are SCORES
-        (if gender is other) Their scores are SCORES
-    """
-    
-    
+ #Output:
+#The students name is NAME LASTNAME, birthday BIRTHDAY.
+#(if gender is male) His scores are SCORES
+ #(if gender is female) Her scores are SCORES
+#(if gender is other) Their scores are SCORES
+"""
+            
+            
 
 #Create the students here, based on Student()
 #Call the methods in the created students
+"""
